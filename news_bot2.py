@@ -4,7 +4,7 @@ import json
 import os
 
 RSS_URL = "https://ria.ru/export/rss2/archive/index.xml"
-BOT_TOKEN = "9032576422:AAHv1DNHkGICUkgU_HT4uBd1NAteRJHWNFA"
+BOT_TOKEN = "9096806267:AAGoMRUf68y9pPe0QeY4Kzn2TwfRT5_z0lw"
 CHAT_ID = "@rianovostimsk"
 SEEN_FILE = "seen_news2.json"
 
